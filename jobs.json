@@ -11,99 +11,11 @@
     "date": "2026-11-29T20:57:48.537Z",
     "status": "scraped",
     "tags": [
-      "manipularea substanțelor chimice",
-      "controlul calității"
+      "Echipamente laborator",
+      "Control calitate"
     ],
     "matchPercentage": 90,
-    "reason": "Laborant chimist cu prelevare și analiză probe, potrivire directă pe chimie și controlul calității."
-  },
-  {
-    "url": "https://www.antibiotice.ro/joburi/operator-productie/",
-    "title": "Operator Productie",
-    "company": "ANTIBIOTICE SA",
-    "location": [
-      "Iași",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:45:30.910Z",
-    "status": "scraped",
-    "tags": [
-      "Monitorizarea parametrilor",
-      "Controlul calității"
-    ],
-    "matchPercentage": 88,
-    "reason": "Operator producție în fabrică farmaceutică, folosește direct competențele din industria chimică."
-  },
-  {
-    "url": "https://cariere.carmistin.ro/jobs/analist-calitate-laborant-craiova",
-    "title": "Analist Calitate / Laborant",
-    "company": "CARMISTIN AGRI S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.540Z",
-    "status": "scraped",
-    "tags": [
-      "echipamente de laborator",
-      "controlul calității"
-    ],
-    "matchPercentage": 85,
-    "reason": "Analist calitate/laborant cu analize fizico-chimice și microbiologice, potrivire directă pe laborator și calitate."
-  },
-  {
-    "url": "https://todayworkforce.ro/jobs/tehnician-calitate-industria-alimentara",
-    "title": "Tehnician Calitate – Industria Alimentara",
-    "company": "TODAY WORKFORCE S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.519Z",
-    "status": "scraped",
-    "tags": [
-      "Controlul calității",
-      "Igienă"
-    ],
-    "matchPercentage": 78,
-    "reason": "Tehnician calitate în industria alimentară, folosește direct controlul calității și normele de igienă."
-  },
-  {
-    "url": "https://www.randstad.ro/locuri-de-munca/controlor-calitate_ploiesti_5516/",
-    "title": "controlor calitate",
-    "company": "RANDSTAD ROMANIA SRL",
-    "location": [
-      "Ploiești",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:18:10.139Z",
-    "status": "scraped",
-    "tags": [
-      "controlul calității",
-      "producție industrială"
-    ],
-    "matchPercentage": 75,
-    "reason": "Controlor calitate în producție, nivel entry, folosește direct controlul calității în producție."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3439144",
-    "title": "TEHNICIAN LABORANT ANALIZE PRODUSE ALIMENTARE",
-    "company": "CONTEC FOODS SRL",
-    "location": [
-      "Galați",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.541Z",
-    "status": "scraped",
-    "tags": [
-      "echipamente de laborator",
-      "controlul calității"
-    ],
-    "matchPercentage": 72,
-    "reason": "Tehnician laborant analize produse alimentare, folosește laboratorul și controlul calității, nivel potrivit."
+    "reason": "Laborant chimist în industrie, cu prelevare și analiză probe, potrivire directă cu competențele tale de laborator și control al calității."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3434694",
@@ -116,28 +28,46 @@
     "date": "2026-11-29T21:16:40.496Z",
     "status": "scraped",
     "tags": [
-      "controlul calității",
-      "proceduri de fabricație"
+      "operarea echipamentelor",
+      "controlul calității"
     ],
-    "matchPercentage": 72,
-    "reason": "Operator în fabricație farmaceutică ce aplică reguli de calitate a medicamentelor și BPF, folosind competențe de control al calității în producție."
+    "matchPercentage": 82,
+    "reason": "Operatorul de fabricație urmărește fișa de fabricație, operează echipamente tehnologice și respectă regulile de calitate, potrivit nivelului entry-level."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3441049",
-    "title": "LABORANT DETERMINARI FIZICO-MECANICE",
-    "company": "MICHELIN ROMANIA S.A.",
+    "url": "https://cariere.carmistin.ro/jobs/analist-calitate-laborant-craiova",
+    "title": "Analist Calitate / Laborant",
+    "company": "CARMISTIN AGRI S.R.L.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-30T17:46:09.841Z",
+    "date": "2026-11-29T21:16:40.540Z",
     "status": "scraped",
     "tags": [
-      "echipamente de laborator",
-      "controlul calității"
+      "Control calitate",
+      "Echipamente laborator"
     ],
-    "matchPercentage": 70,
-    "reason": "Laborant determinări fizico-mecanice, folosește echipamente de laborator și controlul calității, nivel potrivit."
+    "matchPercentage": 80,
+    "reason": "Analist calitate/laborant cu analize fizico-chimice și proceduri HACCP/GMP+, bine aliniat cu controlul calității și munca de laborator."
+  },
+  {
+    "url": "https://www.antibiotice.ro/joburi/operator-productie/",
+    "title": "Operator Productie",
+    "company": "ANTIBIOTICE SA",
+    "location": [
+      "Iași",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T01:42:48.314Z",
+    "status": "scraped",
+    "tags": [
+      "Operare echipamente",
+      "Norme securitate"
+    ],
+    "matchPercentage": 78,
+    "reason": "Rol de operator producție în industria farmaceutică, relevant pentru competențele de operare echipamente și respectare norme."
   },
   {
     "url": "https://ifoam.ro/cariere/operator-utilaje-productie-mase-plastice",
@@ -151,27 +81,80 @@
     "date": "2026-11-29T21:16:40.535Z",
     "status": "scraped",
     "tags": [
-      "operarea echipamentelor",
-      "monitorizarea parametrilor"
+      "Operare echipamente",
+      "Securitate muncă"
     ],
-    "matchPercentage": 70,
-    "reason": "Operator utilaje producție mase plastice, industrie chimică/producție, folosește operarea echipamentelor și parametrii de proces."
+    "matchPercentage": 78,
+    "reason": "Rolul de operator utilaje în producție industrială se potrivește cu competențele de operare echipamente și securitate în muncă."
   },
   {
-    "url": "https://teamtailor.salesconsulting.ro/jobs/8787814-junior-r-d-specialist",
-    "title": "Junior R&amp;D Specialist",
-    "company": "SALES CONSULTING SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3441049",
+    "title": "LABORANT DETERMINARI FIZICO-MECANICE",
+    "company": "MICHELIN ROMANIA S.A.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-30T18:38:03.544Z",
+    "date": "2026-11-30T17:46:09.841Z",
     "status": "scraped",
     "tags": [
-      "controlul calității",
-      "monitorizarea procesului"
+      "Echipamente laborator",
+      "Control calitate"
+    ],
+    "matchPercentage": 75,
+    "reason": "Rol de laborant pentru determinări fizico-mecanice în industrie, potrivit pentru competențe de laborator și control al calității la nivel entry."
+  },
+  {
+    "url": "https://www.antibiotice.ro/joburi/operator-exploatare-si-mentenanta-2/",
+    "title": "Operator exploatare și mentenanță",
+    "company": "ANTIBIOTICE SA",
+    "location": [
+      "Iași",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T01:42:48.314Z",
+    "status": "scraped",
+    "tags": [
+      "Operare echipamente",
+      "Probleme tehnice"
+    ],
+    "matchPercentage": 72,
+    "reason": "Poziție de exploatare și mentenanță în industrie farmaceutică, parțial aliniată cu operarea echipamentelor și rezolvarea problemelor tehnice."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3427605",
+    "title": "TEHNICIAN ÎN PROTECTIA MEDIULUI (TEHNICIAN ECOLOG)",
+    "company": "LAJEDO SRL",
+    "location": [
+      "Ploiești",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.576Z",
+    "status": "scraped",
+    "tags": [
+      "Protecția mediului",
+      "Securitate muncă"
+    ],
+    "matchPercentage": 68,
+    "reason": "Postul de tehnician în protecția mediului se potrivește parțial prin normele de mediu și nivelul liceal cu experiență redusă."
+  },
+  {
+    "url": "https://todayworkforce.ro/jobs/tehnician-calitate-industria-alimentara",
+    "title": "Tehnician Calitate – Industria Alimentara",
+    "company": "TODAY WORKFORCE S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.519Z",
+    "status": "scraped",
+    "tags": [
+      "Control calitate",
+      "Monitorizare procese"
     ],
     "matchPercentage": 65,
-    "reason": "Specialist junior R&D în industria alimentară/chimică cu activități de optimizare a calității produselor și ambalajelor, potrivire parțială."
+    "reason": "Rol de tehnician calitate în industria alimentară, parțial relevant prin controlul calității și monitorizarea parametrilor de proces."
   }
 ]
