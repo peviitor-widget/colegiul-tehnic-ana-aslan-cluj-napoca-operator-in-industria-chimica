@@ -4,35 +4,18 @@
     "title": "LABORANT CHIMIST",
     "company": "BUNGE ROMANIA SRL",
     "location": [
-      "Brăila",
+      "Traian",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T20:57:48.537Z",
+    "date": "2026-12-03T17:59:31.835Z",
     "status": "scraped",
     "tags": [
-      "Echipamente laborator",
-      "Control calitate"
+      "Manipularea substanțelor chimice",
+      "Echipamente laborator"
     ],
     "matchPercentage": 90,
-    "reason": "Laborant chimist în industrie, cu prelevare și analiză probe, potrivire directă cu competențele tale de laborator și control al calității."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3434694",
-    "title": "OPERATOR FABRICATIE FLUX",
-    "company": "STADA M&amp;D SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.496Z",
-    "status": "scraped",
-    "tags": [
-      "operarea echipamentelor",
-      "controlul calității"
-    ],
-    "matchPercentage": 82,
-    "reason": "Operatorul de fabricație urmărește fișa de fabricație, operează echipamente tehnologice și respectă regulile de calitate, potrivit nivelului entry-level."
+    "reason": "Laborant chimist cu prelevare și analiză probe, sub 3 ani experiență, potrivire directă pe chimie și laborator."
   },
   {
     "url": "https://cariere.carmistin.ro/jobs/analist-calitate-laborant-craiova",
@@ -42,32 +25,50 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.540Z",
+    "date": "2026-12-03T17:59:32.014Z",
     "status": "scraped",
     "tags": [
-      "Control calitate",
+      "Controlul calității",
       "Echipamente laborator"
     ],
-    "matchPercentage": 80,
-    "reason": "Analist calitate/laborant cu analize fizico-chimice și proceduri HACCP/GMP+, bine aliniat cu controlul calității și munca de laborator."
+    "matchPercentage": 85,
+    "reason": "Analist calitate/laborant cu analize fizico-chimice și microbiologice, folosește direct competențele de laborator și control calitate."
   },
   {
-    "url": "https://www.antibiotice.ro/joburi/operator-productie/",
-    "title": "Operator Productie",
-    "company": "ANTIBIOTICE SA",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3436850",
+    "title": "OPERATOR POLIESTERI ARMATI CU FIBRA DE STICLA",
+    "company": "DELTA BOATS S.R.L.",
     "location": [
-      "Iași",
+      "Copăceni",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-02T01:42:48.314Z",
+    "date": "2026-12-03T17:59:32.078Z",
     "status": "scraped",
     "tags": [
-      "Operare echipamente",
-      "Norme securitate"
+      "substanțe chimice",
+      "monitorizare proces"
     ],
-    "matchPercentage": 78,
-    "reason": "Rol de operator producție în industria farmaceutică, relevant pentru competențele de operare echipamente și respectare norme."
+    "matchPercentage": 82,
+    "reason": "Operarea presupune dozarea și amestecarea rășinilor, întăritorilor și aditivilor chimici și monitorizarea polimerizării, activități directe din domeniul chimic, la nivel entry-level."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3439144",
+    "title": "TEHNICIAN LABORANT ANALIZE PRODUSE ALIMENTARE",
+    "company": "CONTEC FOODS SRL",
+    "location": [
+      "Tecuci",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.840Z",
+    "status": "scraped",
+    "tags": [
+      "Controlul calității",
+      "Echipamente laborator"
+    ],
+    "matchPercentage": 82,
+    "reason": "Tehnician laborant analize produse alimentare, sub 3 ani experiență, folosește analize de laborator și control calitate."
   },
   {
     "url": "https://ifoam.ro/cariere/operator-utilaje-productie-mase-plastice",
@@ -78,67 +79,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.535Z",
+    "date": "2026-12-03T17:59:31.986Z",
     "status": "scraped",
     "tags": [
-      "Operare echipamente",
-      "Securitate muncă"
+      "Operarea echipamentelor",
+      "Monitorizarea parametrilor"
     ],
     "matchPercentage": 78,
-    "reason": "Rolul de operator utilaje în producție industrială se potrivește cu competențele de operare echipamente și securitate în muncă."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3441049",
-    "title": "LABORANT DETERMINARI FIZICO-MECANICE",
-    "company": "MICHELIN ROMANIA S.A.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-30T17:46:09.841Z",
-    "status": "scraped",
-    "tags": [
-      "Echipamente laborator",
-      "Control calitate"
-    ],
-    "matchPercentage": 75,
-    "reason": "Rol de laborant pentru determinări fizico-mecanice în industrie, potrivit pentru competențe de laborator și control al calității la nivel entry."
-  },
-  {
-    "url": "https://www.antibiotice.ro/joburi/operator-exploatare-si-mentenanta-2/",
-    "title": "Operator exploatare și mentenanță",
-    "company": "ANTIBIOTICE SA",
-    "location": [
-      "Iași",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:42:48.314Z",
-    "status": "scraped",
-    "tags": [
-      "Operare echipamente",
-      "Probleme tehnice"
-    ],
-    "matchPercentage": 72,
-    "reason": "Poziție de exploatare și mentenanță în industrie farmaceutică, parțial aliniată cu operarea echipamentelor și rezolvarea problemelor tehnice."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3427605",
-    "title": "TEHNICIAN ÎN PROTECTIA MEDIULUI (TEHNICIAN ECOLOG)",
-    "company": "LAJEDO SRL",
-    "location": [
-      "Ploiești",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.576Z",
-    "status": "scraped",
-    "tags": [
-      "Protecția mediului",
-      "Securitate muncă"
-    ],
-    "matchPercentage": 68,
-    "reason": "Postul de tehnician în protecția mediului se potrivește parțial prin normele de mediu și nivelul liceal cu experiență redusă."
+    "reason": "Operator pe utilaje de producție mase plastice, folosește direct operarea echipamentelor tehnologice și monitorizarea parametrilor de proces."
   },
   {
     "url": "https://todayworkforce.ro/jobs/tehnician-calitate-industria-alimentara",
@@ -148,13 +96,65 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.519Z",
+    "date": "2026-12-03T17:59:31.940Z",
     "status": "scraped",
     "tags": [
-      "Control calitate",
-      "Monitorizare procese"
+      "controlul calității",
+      "monitorizare parametri"
+    ],
+    "matchPercentage": 68,
+    "reason": "Tehnician calitate în industria alimentară folosește controlul calității și monitorizarea parametrilor, cu studii chimice acceptate, la nivel entry."
+  },
+  {
+    "url": "https://hidroserv.ro/jobs/sshh-executiv-concurs-intern-2-posturi-inspector-ssm-cluj-piatra-neamt",
+    "title": "SSHH Executiv – Concurs intern 2 posturi inspector SSM (Cluj, Piatra Neamt)",
+    "company": "HIDROSERV SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.002Z",
+    "status": "scraped",
+    "tags": [
+      "securitate muncă",
+      "protecția mediului"
+    ],
+    "matchPercentage": 68,
+    "reason": "Inspector SSM folosește direct competențele de securitate și sănătate în muncă, nivel de execuție acceptabil."
+  },
+  {
+    "url": "https://scandia.ro/joburi/responsabil-ssm",
+    "title": "Responsabil SSM",
+    "company": "SCANDIA FOOD SRL",
+    "location": [
+      "Tulcea",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.826Z",
+    "status": "scraped",
+    "tags": [
+      "securitate muncă",
+      "prevenire riscuri"
     ],
     "matchPercentage": 65,
-    "reason": "Rol de tehnician calitate în industria alimentară, parțial relevant prin controlul calității și monitorizarea parametrilor de proces."
+    "reason": "Responsabil SSM se încadrează în domeniul securității și sănătății în muncă la nivel de început/mid."
+  },
+  {
+    "url": "https://www.dphparquet.ro/jobs/controlor-de-calitate",
+    "title": "Controlor de calitate",
+    "company": "DPH PARQUET SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.879Z",
+    "status": "scraped",
+    "tags": [
+      "Controlul calității",
+      "Evidența și raportarea"
+    ],
+    "matchPercentage": 62,
+    "reason": "Post de controlor de calitate în producție, parțial relevant prin competența de control al calității, deși industria lemnului nu este chimică."
   }
 ]
