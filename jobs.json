@@ -1,56 +1,21 @@
 [
   {
-    "url": "https://kronospan-candidate.talent-soft.com/job/job-inginer-chimist-instalatia-de-formaldehida-formalin-production_12918.aspx",
-    "title": "Inginer chimist – instalația de formaldehidă / Formalin Production",
-    "company": "KRONOSPAN SEBES SA",
+    "url": "https://www.antibiotice.ro/joburi/operator-productie/",
+    "title": "Operator Productie",
+    "company": "ANTIBIOTICE SA",
     "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:31:29.547Z",
-    "status": "scraped",
-    "tags": [
-      "Manipularea substanțelor chimice",
-      "Monitorizarea parametrilor de proces"
-    ],
-    "matchPercentage": 84,
-    "reason": "Producție chimică directă de formaldehidă, cu operarea instalației și monitorizarea procesului, la un nivel compatibil cu un absolvent."
-  },
-  {
-    "url": "https://www.jobrapid.ro/locuri-de-munca/operator-la-prelucrarea-cauciucului-in-alba-iulia-1737004.html",
-    "title": "Operator La Prelucrarea Cauciucului",
-    "company": "RAPEL SRL",
-    "location": [
-      "Alba Iulia",
+      "Iași",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:13:08.722Z",
+    "date": "2026-12-07T18:49:40.361Z",
     "status": "scraped",
     "tags": [
-      "Operare echipamente",
-      "Securitate muncă"
+      "Controlul calității",
+      "Norme SSM"
     ],
-    "matchPercentage": 75,
-    "reason": "Rol de operator în producție industrială, potrivit nivelului entry (fără experiență) și competențelor de operare/utilare."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment",
-    "title": "Working Student for Health Safety and Environment",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
-    "status": "scraped",
-    "tags": [
-      "SSM",
-      "Protecția mediului"
-    ],
-    "matchPercentage": 75,
-    "reason": "Rol de working student în SSM/HSE, domeniu relevant pentru normele de securitate și protecția mediului, la nivel potrivit pentru student."
+    "matchPercentage": 95,
+    "reason": "Operator producție în industrie farmaceutică/chimică, potrivire directă cu competențele și domeniul de studiu."
   },
   {
     "url": "https://www.antibiotice.ro/joburi/operator-exploatare-si-mentenanta-2/",
@@ -61,50 +26,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:26:02.279Z",
+    "date": "2026-12-07T18:49:40.361Z",
     "status": "scraped",
     "tags": [
-      "Operarea echipamentelor tehnologice",
-      "Rezolvarea problemelor tehnice"
+      "Operare utilaje",
+      "Rezolvare probleme"
     ],
-    "matchPercentage": 72,
-    "reason": "Operator exploatare și mentenanță în unitate farmaceutică, cu operare echipamente și rezolvarea problemelor tehnice de proces."
-  },
-  {
-    "url": "https://www.randstad.ro/locuri-de-munca/controlor-calitate_ploiesti_5516/",
-    "title": "controlor calitate",
-    "company": "RANDSTAD ROMANIA SRL",
-    "location": [
-      "Ploiești",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:12:52.165Z",
-    "status": "scraped",
-    "tags": [
-      "Control calitate",
-      "Monitorizare parametri"
-    ],
-    "matchPercentage": 72,
-    "reason": "Controlor calitate în producție, studii medii; se potrivește parțial cu controlul calității și monitorizarea procesului."
-  },
-  {
-    "url": "https://www.antibiotice.ro/joburi/operator-productie/",
-    "title": "Operator Productie",
-    "company": "ANTIBIOTICE SA",
-    "location": [
-      "Iași",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:26:02.279Z",
-    "status": "scraped",
-    "tags": [
-      "Operarea echipamentelor tehnologice",
-      "Controlul calității în producție"
-    ],
-    "matchPercentage": 68,
-    "reason": "Operator producție în fabrică farmaceutică, proces tehnologic și control apropiat de competențele chimice, nivel entry."
+    "matchPercentage": 90,
+    "reason": "Operator exploatare și mentenanță în industrie farmaceutică, relevant pentru operare utilaje și intervenții tehnice."
   },
   {
     "url": "https://www.valrom.ro/joburi/operator-statie-amestecare-materii-prime/",
@@ -115,13 +44,31 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:27:23.684Z",
+    "date": "2026-12-07T18:52:37.440Z",
     "status": "scraped",
     "tags": [
-      "Operarea echipamentelor tehnologice",
-      "Monitorizarea parametrilor de proces"
+      "Operare utilaje",
+      "Monitorizare proces"
     ],
-    "matchPercentage": 62,
-    "reason": "Operator la stație de amestecare/dozare materii prime, proces tehnologic parțial chimic, potrivit ca nivel entry."
+    "matchPercentage": 82,
+    "reason": "Rol de operator în producție industrială, cu operarea stațiilor de dozare și amestecare, potrivit competențelor de operator."
+  },
+  {
+    "url": "https://www.valrom.ro/joburi/operator-productie-fabrica-pantelimon/",
+    "title": "Operator Productie Fabrica Pantelimon",
+    "company": "VALROM INDUSTRIE SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:52:37.440Z",
+    "status": "scraped",
+    "tags": [
+      "Operare utilaje",
+      "Manipulare materii"
+    ],
+    "matchPercentage": 75,
+    "reason": "Operator producție în industrie (masă plastică), implică operarea utilajelor și manipularea materiilor prime."
   }
 ]
