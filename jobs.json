@@ -8,14 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:49:40.361Z",
+    "date": "2026-12-08T17:54:55.883Z",
     "status": "scraped",
     "tags": [
-      "Controlul calității",
+      "Operare utilaje",
       "Norme SSM"
     ],
-    "matchPercentage": 95,
-    "reason": "Operator producție în industrie farmaceutică/chimică, potrivire directă cu competențele și domeniul de studiu."
+    "matchPercentage": 92,
+    "reason": "Operator producție în companie farmaceutică/chimică, potrivire directă cu competențele de operare și norme de siguranță."
   },
   {
     "url": "https://www.antibiotice.ro/joburi/operator-exploatare-si-mentenanta-2/",
@@ -26,14 +26,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:49:40.361Z",
+    "date": "2026-12-08T17:54:55.883Z",
     "status": "scraped",
     "tags": [
       "Operare utilaje",
       "Rezolvare probleme"
     ],
-    "matchPercentage": 90,
-    "reason": "Operator exploatare și mentenanță în industrie farmaceutică, relevant pentru operare utilaje și intervenții tehnice."
+    "matchPercentage": 88,
+    "reason": "Operator exploatare și mentenanță în industrie farmaceutică/chimică, relevant pentru operare utilaje și rezolvare probleme tehnice."
   },
   {
     "url": "https://www.valrom.ro/joburi/operator-statie-amestecare-materii-prime/",
@@ -44,14 +44,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:52:37.440Z",
+    "date": "2026-12-08T17:56:27.163Z",
     "status": "scraped",
     "tags": [
       "Operare utilaje",
       "Monitorizare proces"
     ],
     "matchPercentage": 82,
-    "reason": "Rol de operator în producție industrială, cu operarea stațiilor de dozare și amestecare, potrivit competențelor de operator."
+    "reason": "Rol de operator în producție industrială, cu operarea utilajelor și gestionarea procesului de amestecare, potrivit nivelului."
   },
   {
     "url": "https://www.valrom.ro/joburi/operator-productie-fabrica-pantelimon/",
@@ -62,13 +62,67 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:52:37.440Z",
+    "date": "2026-12-08T17:56:27.163Z",
     "status": "scraped",
     "tags": [
       "Operare utilaje",
-      "Manipulare materii"
+      "Norme SSM"
     ],
-    "matchPercentage": 75,
-    "reason": "Operator producție în industrie (masă plastică), implică operarea utilajelor și manipularea materiilor prime."
+    "matchPercentage": 76,
+    "reason": "Operator producție în industrie, cu operare utilaje și lucru cu materii prime; relevant parțial pentru profilul de operator."
+  },
+  {
+    "url": "https://www.randstad.ro/locuri-de-munca/controlor-calitate_ploiesti_5516/",
+    "title": "controlor calitate",
+    "company": "RANDSTAD ROMANIA SRL",
+    "location": [
+      "Ploiești",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:37:56.043Z",
+    "status": "scraped",
+    "tags": [
+      "controlul calității",
+      "producție"
+    ],
+    "matchPercentage": 72,
+    "reason": "Controlor calitate în producție, folosește direct competența de control al calității, nivel entry-level accesibil."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment",
+    "title": "Working Student for Health Safety and Environment",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:57:59.115Z",
+    "status": "scraped",
+    "tags": [
+      "SSM",
+      "Protecția mediului"
+    ],
+    "matchPercentage": 72,
+    "reason": "Rol de student în SSM/mediu, relevant parțial pentru securitate în muncă și protecția mediului, nivel potrivit."
+  },
+  {
+    "url": "https://turbomecanica.ro/job/controlor-calitate-montaj-incercari/",
+    "title": "Controlor calitate montaj - incercari",
+    "company": "TURBOMECANICA SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:26:56.284Z",
+    "status": "scraped",
+    "tags": [
+      "controlul calității",
+      "echipamente de laborator"
+    ],
+    "matchPercentage": 63,
+    "reason": "Controlor calitate montaj/încercări, implică controlul calității și echipamente de măsurare, potrivire parțială de domeniu."
   }
 ]
