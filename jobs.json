@@ -1,5 +1,22 @@
 [
   {
+    "url": "https://kronospan-candidate.talent-soft.com/job/job-inginer-chimist-instalatia-de-formaldehida-formalin-production_12918.aspx",
+    "title": "Inginer chimist – instalația de formaldehidă / Formalin Production",
+    "company": "KRONOSPAN SEBES SA",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-09T20:34:31.327Z",
+    "status": "scraped",
+    "tags": [
+      "manipulare substanțe",
+      "monitorizare proces"
+    ],
+    "matchPercentage": 85,
+    "reason": "Inginer chimist în instalația de formaldehidă — domeniu chimic direct, sarcinile folosesc manipularea substanțelor, monitorizarea parametrilor și securitatea în muncă."
+  },
+  {
     "url": "https://www.antibiotice.ro/joburi/operator-productie/",
     "title": "Operator Productie",
     "company": "ANTIBIOTICE SA",
@@ -8,14 +25,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:54:55.883Z",
+    "date": "2026-12-09T20:16:32.141Z",
     "status": "scraped",
     "tags": [
-      "Operare utilaje",
-      "Norme SSM"
+      "operare echipamente",
+      "control calitate"
     ],
-    "matchPercentage": 92,
-    "reason": "Operator producție în companie farmaceutică/chimică, potrivire directă cu competențele de operare și norme de siguranță."
+    "matchPercentage": 78,
+    "reason": "Operator producție în industria farmaceutică — folosește operarea echipamentelor tehnologice, controlul calității și respectarea normelor de securitate."
   },
   {
     "url": "https://www.antibiotice.ro/joburi/operator-exploatare-si-mentenanta-2/",
@@ -26,68 +43,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:54:55.883Z",
+    "date": "2026-12-09T20:16:32.141Z",
     "status": "scraped",
     "tags": [
-      "Operare utilaje",
-      "Rezolvare probleme"
-    ],
-    "matchPercentage": 88,
-    "reason": "Operator exploatare și mentenanță în industrie farmaceutică/chimică, relevant pentru operare utilaje și rezolvare probleme tehnice."
-  },
-  {
-    "url": "https://www.valrom.ro/joburi/operator-statie-amestecare-materii-prime/",
-    "title": "Operator Statie Amestecare Materii Prime",
-    "company": "VALROM INDUSTRIE SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-08T17:56:27.163Z",
-    "status": "scraped",
-    "tags": [
-      "Operare utilaje",
-      "Monitorizare proces"
-    ],
-    "matchPercentage": 82,
-    "reason": "Rol de operator în producție industrială, cu operarea utilajelor și gestionarea procesului de amestecare, potrivit nivelului."
-  },
-  {
-    "url": "https://www.valrom.ro/joburi/operator-productie-fabrica-pantelimon/",
-    "title": "Operator Productie Fabrica Pantelimon",
-    "company": "VALROM INDUSTRIE SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-08T17:56:27.163Z",
-    "status": "scraped",
-    "tags": [
-      "Operare utilaje",
-      "Norme SSM"
-    ],
-    "matchPercentage": 76,
-    "reason": "Operator producție în industrie, cu operare utilaje și lucru cu materii prime; relevant parțial pentru profilul de operator."
-  },
-  {
-    "url": "https://www.randstad.ro/locuri-de-munca/controlor-calitate_ploiesti_5516/",
-    "title": "controlor calitate",
-    "company": "RANDSTAD ROMANIA SRL",
-    "location": [
-      "Ploiești",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-08T17:37:56.043Z",
-    "status": "scraped",
-    "tags": [
-      "controlul calității",
-      "producție"
+      "operare echipamente",
+      "rezolvare probleme"
     ],
     "matchPercentage": 72,
-    "reason": "Controlor calitate în producție, folosește direct competența de control al calității, nivel entry-level accesibil."
+    "reason": "Operator exploatare și mentenanță — implică operarea echipamentelor tehnologice și rezolvarea problemelor tehnice din exploatare."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment",
@@ -98,31 +61,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:57:59.115Z",
+    "date": "2026-12-09T20:23:17.471Z",
     "status": "scraped",
     "tags": [
       "SSM",
       "Protecția mediului"
     ],
-    "matchPercentage": 72,
-    "reason": "Rol de student în SSM/mediu, relevant parțial pentru securitate în muncă și protecția mediului, nivel potrivit."
-  },
-  {
-    "url": "https://turbomecanica.ro/job/controlor-calitate-montaj-incercari/",
-    "title": "Controlor calitate montaj - incercari",
-    "company": "TURBOMECANICA SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-08T17:26:56.284Z",
-    "status": "scraped",
-    "tags": [
-      "controlul calității",
-      "echipamente de laborator"
-    ],
-    "matchPercentage": 63,
-    "reason": "Controlor calitate montaj/încercări, implică controlul calității și echipamente de măsurare, potrivire parțială de domeniu."
+    "matchPercentage": 68,
+    "reason": "Rol de student în SSM/mediu, relevant parțial pentru norme de securitate și protecția mediului, dar nu implică operare tehnologică sau lucrul cu substanțe chimice."
   }
 ]
