@@ -1,22 +1,5 @@
 [
   {
-    "url": "https://kronospan-candidate.talent-soft.com/job/job-inginer-chimist-instalatia-de-formaldehida-formalin-production_12918.aspx",
-    "title": "Inginer chimist – instalația de formaldehidă / Formalin Production",
-    "company": "KRONOSPAN SEBES SA",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:34:31.327Z",
-    "status": "scraped",
-    "tags": [
-      "manipulare substanțe",
-      "monitorizare proces"
-    ],
-    "matchPercentage": 85,
-    "reason": "Inginer chimist în instalația de formaldehidă — domeniu chimic direct, sarcinile folosesc manipularea substanțelor, monitorizarea parametrilor și securitatea în muncă."
-  },
-  {
     "url": "https://www.antibiotice.ro/joburi/operator-productie/",
     "title": "Operator Productie",
     "company": "ANTIBIOTICE SA",
@@ -25,32 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:16:32.141Z",
+    "date": "2026-12-10T22:11:37.173Z",
     "status": "scraped",
     "tags": [
-      "operare echipamente",
-      "control calitate"
+      "Operare utilaje",
+      "Securitate muncă"
     ],
-    "matchPercentage": 78,
-    "reason": "Operator producție în industria farmaceutică — folosește operarea echipamentelor tehnologice, controlul calității și respectarea normelor de securitate."
-  },
-  {
-    "url": "https://www.antibiotice.ro/joburi/operator-exploatare-si-mentenanta-2/",
-    "title": "Operator exploatare și mentenanță",
-    "company": "ANTIBIOTICE SA",
-    "location": [
-      "Iași",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:16:32.141Z",
-    "status": "scraped",
-    "tags": [
-      "operare echipamente",
-      "rezolvare probleme"
-    ],
-    "matchPercentage": 72,
-    "reason": "Operator exploatare și mentenanță — implică operarea echipamentelor tehnologice și rezolvarea problemelor tehnice din exploatare."
+    "matchPercentage": 90,
+    "reason": "Operator producție în industrie farmaceutică/chimică, potrivire directă cu competențele de operator."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment",
@@ -61,13 +26,120 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:23:17.471Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
-      "SSM",
-      "Protecția mediului"
+      "securitate muncă",
+      "protecție mediu"
+    ],
+    "matchPercentage": 85,
+    "reason": "Stagiu HSE în mediu engineering, folosește direct normele de securitate și protecția mediului."
+  },
+  {
+    "url": "https://www.antibiotice.ro/joburi/operator-exploatare-si-mentenanta-2/",
+    "title": "Operator exploatare și mentenanță",
+    "company": "ANTIBIOTICE SA",
+    "location": [
+      "Iași",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:11:37.173Z",
+    "status": "scraped",
+    "tags": [
+      "Operare utilaje",
+      "Rezolvare probleme"
+    ],
+    "matchPercentage": 82,
+    "reason": "Exploatare și mentenanță în industrie farmaceutică, relevant pentru operare utilaje și intervenții tehnice."
+  },
+  {
+    "url": "https://www.valrom.ro/joburi/operator-statie-amestecare-materii-prime/",
+    "title": "Operator Statie Amestecare Materii Prime",
+    "company": "VALROM INDUSTRIE SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:13:43.176Z",
+    "status": "scraped",
+    "tags": [
+      "Operare utilaje",
+      "Monitorizare proces"
+    ],
+    "matchPercentage": 74,
+    "reason": "Operator producție (amestecare materii prime), potrivit ca nivel și parțial ca domeniu industrial."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3441049",
+    "title": "LABORANT DETERMINARI FIZICO-MECANICE",
+    "company": "MICHELIN ROMANIA S.A.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-11T19:47:08.728Z",
+    "status": "scraped",
+    "tags": [
+      "echipamente laborator",
+      "control calitate"
+    ],
+    "matchPercentage": 74,
+    "reason": "Laborant determinări fizico-mecanice folosește echipamente de laborator și controlul calității, sub 3 ani experiență."
+  },
+  {
+    "url": "https://www.valrom.ro/joburi/operator-productie-fabrica-pantelimon/",
+    "title": "Operator Productie Fabrica Pantelimon",
+    "company": "VALROM INDUSTRIE SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:13:43.176Z",
+    "status": "scraped",
+    "tags": [
+      "Operare utilaje",
+      "Securitate muncă"
+    ],
+    "matchPercentage": 70,
+    "reason": "Operator producție industrială, sarcini de operare utilaje și proces, dar nu în industrie chimică."
+  },
+  {
+    "url": "https://www.randstad.ro/locuri-de-munca/controlor-calitate_ploiesti_5516/",
+    "title": "controlor calitate",
+    "company": "RANDSTAD ROMANIA SRL",
+    "location": [
+      "Ploiești",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T21:56:58.015Z",
+    "status": "scraped",
+    "tags": [
+      "control calitate",
+      "monitorizare proces"
     ],
     "matchPercentage": 68,
-    "reason": "Rol de student în SSM/mediu, relevant parțial pentru norme de securitate și protecția mediului, dar nu implică operare tehnologică sau lucrul cu substanțe chimice."
+    "reason": "Controlor calitate în producție, potrivit entry-level și competențelor de control al calității."
+  },
+  {
+    "url": "https://turbomecanica.ro/job/controlor-calitate-montaj-incercari/",
+    "title": "Controlor calitate montaj - incercari",
+    "company": "TURBOMECANICA SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T21:37:57.514Z",
+    "status": "scraped",
+    "tags": [
+      "control calitate",
+      "echipamente laborator"
+    ],
+    "matchPercentage": 67,
+    "reason": "Control al calității montajului și încercărilor, cu 1 an experiență și echipamente de măsurare."
   }
 ]
